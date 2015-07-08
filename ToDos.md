@@ -1,3 +1,4 @@
+Last Update: 8. Juli 2015
 
 ### LogDB
 - Check optimized frame format: https://github.com/bitcoin/bitcoin/pull/5686#issuecomment-103354054
