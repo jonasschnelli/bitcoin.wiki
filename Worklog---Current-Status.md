@@ -1,4 +1,4 @@
-## 8. Jule 2015
+## 8. June 2015
 Decided to start a bitcoin fork (made 2015/05/corewallet as main branch in jonasschnelli/bitcoin) with the goal, later merging into the main bitcoin/bitcoin repository.
 
 Current status:
